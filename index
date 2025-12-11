@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Spanish Fork City Web</title>
+    <link rel="icon" type="image/x-icon" href="Images/city.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <h1>Spanish Fork</h1>
+    <h3>Pride & Progress</h3>
+</header> 
+
+<main>
+    <div class="b">
+        <a href="index.html">Home</a>
+        <a href="Food.html">Foods</a>
+        <a href="Events.html">Events</a>
+        <a href="Outdoor.html">Outdoor Activities</a>
+        <a href="Attractions.html">Attractions</a>
+        <a href="Culture.html">Cultural sites</a>
+    </div>
+</main>
+<br>
+
+<div class="slideshow">
+
+    <input type="radio" name="slide" id="s1" checked>
+    <input type="radio" name="slide" id="s2">
+    <input type="radio" name="slide" id="s3">
+
+    <div class="slides">
+        <div class="slide">
+            <img src="Images/city_hall.jpg" alt="">
+        </div>
+        <div class="slide">
+            <img src="Images/wat.jpg" alt="">
+        </div>
+        <div class="slide">
+            <img src="Images/palace.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="controls">
+        <label for="s1"></label>
+        <label for="s2"></label>
+        <label for="s3"></label>
+    </div>
+
+    
+
+</div>
+
+
+<div id="Number_one">
+    <b>Come visit Spanish Fork</b>
+    
+        <h4>Spanish fork is very widely know has one of the largest Icelandic settlments, roughly the 3rd largest in the world</h4>
+
+    <div class="map">
+    <img src="Images/ice.jpg" alt="Example">    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d97644.1988937368!2d-111.71673195079343!3d40.11150719589518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x874db9d7dc27d89d%3A0x8b6bd315d9f959d0!2sSpanish%20Fork%2C%20UT%2084660!5e0!3m2!1sen!2sus!4v1764618540161!5m2!1sen!2sus" width="525" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    
+</div>
+
+
+
+
+
+<footer>
+    <img src="images/Logo.png" alt="Wierd">
+    <div class="foot">
+        <a href="Review.html">Review</a>
+    </div>
+</footer>
+
+</body>
+</html>
